@@ -1,0 +1,160 @@
+<!-- Nombres y apellidos: Sergi Garcia Celma -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js"></script>
+
+  <!-- PASO 1: Cambia el título por el nombre de tu negocio -->
+  <title>Concesionario Garcia</title>
+
+  <!-- Enlace a la hoja de estilos -->
+  
+</head>
+<body>
+
+  <!-- ============================================================
+       CABECERA
+       Contiene el nombre del negocio y el menú de navegación.
+       ============================================================ -->
+  <header>
+
+    <!-- Botón de menú para móvil (solo visible en pantallas pequeñas) -->
+    <button onclick="toggleMenu()" class="menu-toggle" id="menu-toggle">☰ Menú</button>
+
+    <!-- PASO 3: Puedes cambiar los textos de los enlaces si quieres -->
+    <nav id="navegacion">
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <!-- otros enlaces -->
+    </nav>
+
+  </header>
+
+
+  <!-- ============================================================
+       SECCIÓN HERO (BIENVENIDA)
+       La primera sección que ve el usuario al entrar.
+       ============================================================ -->
+  <section id="hero">
+
+    <!-- PASO 4: Cambia el título y la frase de bienvenida -->
+    <h1>Bienvenido a Concesionario Garcia</h1>
+    
+    <p>Conducimos el futuro del lujo</p>
+
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN SERVICIOS / PRODUCTOS
+       Tres tarjetas con lo que ofrece tu negocio.
+       ============================================================ -->
+  <section id="servicios">
+
+    <h2>Nuestros productos</h2>
+
+    <hr>
+
+    <div class="tarjetas">
+
+      <!-- PASO 5: Cambia el emoji, título y descripción de cada tarjeta -->
+      <div class="tarjeta">
+        <h3>BMW M5</h3>
+        <div class="tarjeta-icono"><img src="images/bmwm5.jpg" alt="BMW M5"></div>
+      </div>
+      <div class="tarjeta">
+        <h3>Mercedes-AMG GT</h3>
+        <div class="tarjeta-icono"><img src="images/mercedes.jpg" alt="Mercedes-AMG GT"></div>
+      </div>
+      <div class="tarjeta">
+        <h3>Audi RS e-tron GT</h3>
+        <div class="tarjeta-icono"><img src="images/audi.jpg" alt="Audi RS e-tron GT"></div>
+      </div>
+      <!-- Duplica aquí con los otros servicios / productos -->
+
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN SOBRE NOSOTROS
+       Un párrafo presentando el negocio.
+       ============================================================ -->
+  <section id="nosotros">
+
+    <h2>Sobre nosotros</h2>
+    <p>
+      Nuestra Historia / Filosofía: Nacimos de la obsesión por la excelencia mecánica. No somos un simple punto de venta; somos curadores de las mejores piezas de ingeniería del mercado, en nuestro catalogo encontraras todo tipo de sistemas eficientes.
+      El Equipo: destacando su experiencia y especialización en marcas premium.
+      El Estándar de Calidad (Certificación): Cada vehículo de nuestro stock supera una auditoría técnica de 150 puntos, garantizando que su estado estético y mecánico es impecable.
+      Garantía y Tranquilidad: Al comprar su vehículo en nuestro concesionario, accede de forma automática a una red de protección integral diseñada para ofrecerle la máxima seguridad dentro y fuera del país.
+      Garantía con Cobertura Europea: Su vehículo está protegido en cualquier taller oficial de la marca (BMW, Mercedes-Benz, Audi o Volkswagen) dentro de la Unión Europea.
+      Certificación M5ultipunto: Todos los coches pasan por una rigurosa revisión técnica y mecánica antes de la entrega para garantizar su perfecto estado y kilometraje real.
+      Asistencia en Carretera 24/7: Servicio de asistencia telefónica y grúa disponible las 24 horas, los 365 días del año, en toda Europa.
+      Garantía de Movilidad: Si su coche necesita una reparación en ruta, gestionamos un vehículo de sustitución o alojamiento para que su viaje nunca se detenga.
+      Recambios 100% Originales: Cualquier intervención cubierta se realiza exclusivamente por técnicos de las marcas utilizando piezas oficiales de los fabricantes.
+    </p>
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN CONTACTO
+       Formulario con nombre, email y mensaje.
+       ============================================================ -->
+  <section id="contacto">
+    <div>
+      <h2>Contacto</h2>
+      <p>¿Tienes alguna pregunta? Escríbenos y te respondemos lo antes posible.</p>
+
+      <!-- Formulario de contacto -->
+      <form onsubmit="sendForm(event)" id="formulario-contacto">
+        <div>
+          <label for="nombre">Nombre*</label>
+          <input id="nombre" type="text" maxlength="10" required placeholder="Escribe tu nombre"/>
+        </div>
+        <div>
+          <label for="apellidos">Apellidos*</label>
+          <input id="apellidos" type="text" maxlength="20" required placeholder="Escribe tus apellidos"/>
+        </div>
+        <div>
+          <label for="email">Correo electrónico*</label>
+          <input id="email" type="email" maxlength="20" required placeholder="example@example.com"/>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje*</label>
+          <textarea style="resize: none;" rows="4" required id="mensaje" placeholder="Escribe un mensaje..."></textarea>
+        </div>
+        <div>
+          <input type="submit" value="Enviar"/>
+        </div>
+      </form>
+
+      <!-- PASO 7: Este div mostrará el mensaje de confirmación con JavaScript -->
+      <!-- No borres este div, aunque ahora esté vacío -->
+      <div id="confirmacion"></div>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       PIE DE PÁGINA
+       ============================================================ -->
+  <footer>
+
+    <!-- PASO 8: Cambia el nombre del negocio -->
+    <p>Mercedes-Benz, AMG, SMART Barcelona. Auto Beltrán© 2026</p>
+    <p>concesionariogarcia@gmail.es</p>
+
+  </footer>
+
+
+  <!-- Enlace al archivo JavaScript (siempre antes de cerrar </body ) -->
+
+</body>
+</html>
